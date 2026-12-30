@@ -1619,6 +1619,16 @@ a.detail-value:hover {
   gap: 8px;
 }
 
+.location-map {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  min-height: 260px;
+  margin-top: 18px;
+  border: 1px solid var(--line);
+  background: var(--panel-elev);
+}
+
 .chip {
   padding: 5px 12px;
   font: 600 10px 'DM Sans', sans-serif;
