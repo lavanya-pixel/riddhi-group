@@ -1,0 +1,6 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Static HTML/CSS/JS site: there is nothing to install or compile, so no build
+# command is set. Netlify publishes the folder that contains index.html as is.
+[build]
+  publish = "riddhi-group-website/riddhi-group-website"
